@@ -475,15 +475,6 @@ export const directoryData = [
   },
   {
     id: "44",
-    name: "Karolina Fierro",
-    position: "Inv. Adjunto 1",
-    email: "kfierro@humboldt.org.co",
-    image:
-      "img/directorio/DICO/colecciones/especies/Karolina Fierro Calderon.png",
-    ciudad: "Cali - Valle",
-    profesion: "Biología",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Colecciones y Gestión de Especies",
   },
 
   {
@@ -996,27 +987,9 @@ export const directoryData = [
   },
   {
     id: "88",
-    name: "Bibiana Gómez",
-    position: "Inv. Principal",
-    email: "bgomezv@humboldt.org.co",
-    image:
-      "img/directorio/DICO/estudiossocioecologicos/analisisecosistemas/Bibiana Gomez Valencia.png",
-    ciudad: "Bogotá",
-    profesion: "Biología",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Estudio Socio Ecológicos y Cambio Global",
   },
   {
     id: "89",
-    name: "Jennyfer Ruiz",
-    position: "Inv. Asistente 2",
-    email: "jruiz@humboldt.org.co",
-    image:
-      "img/directorio/DICO/estudiossocioecologicos/analisisecosistemas/Jennyfer Ruiz Sanchez.jpg",
-    ciudad: "Bogotá",
-    profesion: "Biología",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Estudio Socio Ecológicos y Cambio Global",
   },
   {
     id: "91",
@@ -1056,15 +1029,6 @@ export const directoryData = [
   },
   {
     id: "95",
-    name: "Mónica Hernández",
-    position: "Inv. Titular 1",
-    email: "mhernandez@humboldt.org.co",
-    image:
-      "img/directorio/DICO/estudiossocioecologicos/aspectoseconomicos/Monica Patricia Hernandez.png",
-    ciudad: "Bogotá",
-    profesion: "Historia",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Estudio Socio Ecológicos y Cambio Global",
   },
   {
     id: "96",
@@ -1092,15 +1056,6 @@ export const directoryData = [
   },
   {
     id: "98",
-    name: "Hector Arango",
-    position: "Inv. Asistente 1",
-    email: "harango@humboldt.org.co",
-    image:
-      "img/directorio/DICO/estudiossocioecologicos/aspectoseconomicos/Hector Manuel Arango Martinez.jpg",
-    ciudad: "Villa de Leyva - Boyacá",
-    profesion: "Villa de Leyva - Boyacá",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Estudio Socio Ecológicos y Cambio Global",
   },
   {
     id: "99",
@@ -1629,15 +1584,6 @@ export const directoryData = [
   },
   {
     id: "145",
-    name: "Pahola López",
-    position: "Inv. Asistente 1",
-    email: "plopez@humboldt.org.co",
-    image:
-      "img/directorio/DICO/apropiacionsocial/educacionambiental/Yesica Pahola Lopez Velasquez.jpg",
-    ciudad: "Guachucal - Nariño",
-    profesion: "Licenciatura en Biología",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Centro de Apropiación Social",
   },
   {
     id: "146",
@@ -2014,15 +1960,6 @@ export const directoryData = [
   },
   {
     id: "182",
-    name: "Alfio E. Barragan",
-    position: "Inv. Asistente 2",
-    email: "abarragan@humboldt.org.co",
-    image:
-      "img/directorio/DICO/informacioncientifica/Alfio Efrén Barragán Castillo.png",
-    ciudad: "Bogotá",
-    profesion: "Diseño Visual",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Gerencia de Información Científica",
   },
   {
     id: "183",
@@ -2373,15 +2310,6 @@ export const directoryData = [
   },
   {
     id: "213",
-    name: "Edwin S. Uribe",
-    position: "Inv. Asistente 1",
-    email: "euribe@humboldt.org.co",
-    image:
-      "img/directorio/DICO/informacioncientifica/analisisysintesis/Edwin Styben Uribe Velasquez.jpg",
-    ciudad: "Bogotá",
-    profesion: "Biología",
-    direccion: "Dirección Conocimiento",
-    gerencia: "Gerencia de Información Científica",
   },
   /* Dirección de relacionamiento */
   {
@@ -2408,15 +2336,6 @@ export const directoryData = [
   },
   {
     id: "217",
-    name: "Sandra Perdomo",
-    position: "Gerente",
-    email: "sperdomo@humboldt.org.co",
-    image:
-      "img/directorio/DIRE/gerenciapolitica/Sandra Jeannette Perdomo Medina.png",
-    ciudad: "Bogotá",
-    profesion: "Ciencia Política y Gobierno",
-    direccion: "Dirección de Relacionamiento",
-    gerencia: "Gerencia de Política Pública y Cooperación",
   },
   {
     id: "218",
@@ -2661,15 +2580,6 @@ export const directoryData = [
   },
   {
     id: "239",
-    name: "José Hernández",
-    position: "Analista",
-    email: "jlhernandez@humboldt.org.co",
-    image:
-      "img/directorio/DIRE/gerenciaexperiencias/comunicaciones/arteydiseño/Jose Libardo Hernández Montenegro.jpg",
-    ciudad: "Bogotá",
-    profesion: "Diseño Gráfico",
-    direccion: "Dirección de Relacionamiento",
-    gerencia: "Gerencia de Experiencias",
   },
   {
     id: "240",
@@ -2879,14 +2789,6 @@ export const directoryData = [
   },
   {
     id: "261",
-    name: "Cindy T. Beltrán",
-    position: "Analista Junior",
-    email: "cbeltran@humboldt.org.co",
-    image: "img/directorio/ingresos_2026/agosto/Cindy Beltran.png",
-    ciudad: "Bogotá",
-    profesion: "Administración De Empresas",
-    direccion: "Dirección de Desarrollo Organizacional",
-    gerencia: "Gerencia de Gestión Humana",
   },
   {
     id: "263",
@@ -2930,28 +2832,12 @@ export const directoryData = [
   /* Gerencia de Tecnología */
   {
     id: "267",
-    name: "Francisco Reyes",
-    position: "Gerente",
-    email: "fereyes@humboldt.org.co",
-    image: "img/directorio/DDO/tecnologia/Francisco Ernesto Reyes Jimenez.jpeg",
-    ciudad: "Bogotá",
-    profesion: "Ingeniería De Sistemas",
-    direccion: "Dirección de Desarrollo Organizacional",
-    gerencia: "Gerencia de Tecnología",
   },
   {
     id: "268",
   },
   {
     id: "269",
-    name: "Fanny P. Peña",
-    position: "Analista",
-    email: "fpena@humboldt.org.co",
-    image: "img/directorio/DDO/tecnologia/Fanny Paola Peña Samaca.png",
-    ciudad: "Bogotá",
-    profesion: "Administración De Empresas",
-    direccion: "Dirección de Desarrollo Organizacional",
-    gerencia: "Gerencia de Tecnología",
   },
   {
     id: "270",
@@ -3090,15 +2976,6 @@ export const directoryData = [
   },
   {
     id: "285",
-    name: "Darío Leal",
-    position: "Líder",
-    email: "dleal@humboldt.org.co",
-    image:
-      "img/directorio/DDO/gestionestrategica/gestionproyectos/Dario Fernando Leal Ussa.jpeg",
-    ciudad: "Bogotá",
-    profesion: "Administración De Empresas",
-    direccion: "Dirección de Desarrollo Organizacional",
-    gerencia: "Gerencia de Gestión Estratégica",
   },
   {
     id: "286",
@@ -3235,23 +3112,14 @@ export const directoryData = [
   },
   {
     id: "299",
-    name: "Diana Lozano",
-    position: "Auxiliar",
-    email: "dlozano@humboldt.org.co",
-    image:
-      "img/directorio/DDO/gestionestrategica/gestiondocumental/Diana Liseth Lozano Salinas.png",
-    ciudad: "Bogotá",
-    profesion: "Asistencia de Organización de Archivos",
-    direccion: "Dirección de Desarrollo Organizacional",
-    gerencia: "Gerencia de Gestión Estratégica",
   },
   /* Dirección Financiera y Administrativa */
   {
     id: "300",
-    name: "Marcelo Betancur Correa",
-    position: "Director",
-    email: "rbetancur@humboldt.org.co",
-    image: "img/directorio/DIFA/Ricardo Marcelo Bentacur Correa.png",
+    name: "Maria Fernanda Ardila",
+    position: "Directora",
+    email: "mardila@humboldt.org.co",
+    image: "img/directorio/DIFA/Maria Fernanda Ardila Romero.jpg",
     ciudad: "Bogotá",
     profesion: "Administración De Empresas",
     direccion: "Dirección Financiera y Administrativa",
@@ -3265,8 +3133,8 @@ export const directoryData = [
     image: "img/directorio/DIFA/Cesar Arnovil Sossa Chaparro.png",
     ciudad: "Bogotá",
     profesion: "Construcción y Gestión en Arquitectura",
-    direccion: "Dirección Financiera y Administrativa",
-    gerencia: "",
+    direccion: "Dirección de Desarrollo Organizacional",
+    gerencia: "Gerencia de Tecnología",
   },
   {
     id: "302",
@@ -3276,8 +3144,8 @@ export const directoryData = [
     image: "img/directorio/DIFA/Helmuth Yesit Bettin Alvarez.png",
     ciudad: "Chía - Cundinamarca",
     profesion: "Ingeniería Industrial",
-    direccion: "Dirección Financiera y Administrativa",
-    gerencia: "",
+    direccion: "Dirección de Desarrollo Organizacional",
+    gerencia: "Gerencia de Tecnología",
   },
   {
     id: "303",
@@ -3631,15 +3499,6 @@ export const directoryData = [
   },
   {
     id: "340",
-    name: "Andrés F. Mendoza",
-    position: "Conductor Logístico",
-    email: "amendoza@humboldt.org.co",
-    image:
-      "img/directorio/DIFA/gerenciaadministrativa/logistica/almacen/Andres Fernando Mendoza Chunza.png",
-    ciudad: "Bogotá",
-    profesion: "",
-    direccion: "Dirección Financiera y Administrativa",
-    gerencia: "Gerencia Administrativa",
   },
   {
     id: "341",
@@ -4512,15 +4371,6 @@ export const directoryData = [
 
   {
     id: "420",
-    name: "Jose Lobo Camargo",
-    position: "Inv. Asistente",
-    email: "jlobo@humboldt.org.co",
-    image:
-      "img/directorio/DICO/economiayfinanzas/laboratorioinnovacion/José de Jesús Lobo Camargo.jpeg",
-    ciudad: "Montería",
-    profesion: "Economía",
-    direccion: "Dirección de Conocimiento",
-    gerencia: "Centro de Economía y Finanzas de la Biodiversidad",
   },
   {
     id: "421",
@@ -4801,15 +4651,6 @@ export const directoryData = [
   },
   {
     id: "446",
-    name: "Sebastián Martínez",
-    position: "Abogado Especialista 2",
-    email: "@humboldt.org.co",
-    image:
-      "img/directorio/DIFA/gerenciaadministrativa/contratos/Sebastian Martinez Espinosa.jpg",
-    ciudad: "Bogotá",
-    profesion: "Derecho",
-    direccion: "Dirección Financiera y Administrativa",
-    gerencia: "Gerencia Administrativa",
   },
   {
     id: "447",
@@ -5011,15 +4852,6 @@ export const directoryData = [
   },
   {
     id: "468",
-    name: "Leidy T. Restrepo",
-    position: "Baqueano",
-    email: "lrestrepo@humboldt.org.co",
-    image:
-      "img/directorio/DICO/colecciones/avesyhuevos/Leidy Tatiana Restrepo.jpg",
-    ciudad: "Bogotá",
-    profesion: "Ingeniería Ambiental",
-    direccion: "Dirección de Conocimiento",
-    gerencia: "Centro de Colecciones y Gestión de Especies",
   },
   {
     id: "469",
@@ -5050,14 +4882,6 @@ export const directoryData = [
 
   {
     id: "473",
-    name: "Cristian Orrego",
-    position: "Baqueano",
-    email: "corrego@humboldt.org.co",
-    image: "img/directorio/DICO/colecciones/avesyhuevos/Cristian Orrego.jpeg",
-    ciudad: "Bogotá",
-    profesion: "",
-    direccion: "Dirección de Conocimiento",
-    gerencia: "Centro de Colecciones y Gestión de Especies",
   },
 
   {
@@ -5230,14 +5054,6 @@ export const directoryData = [
   },
   {
     id: "492",
-    name: "Maria I. Lopera",
-    position: "Baqueano",
-    email: "mlopera@humboldt.org.co",
-    image: "img/Imagen Desconocida.jpeg",
-    ciudad: "Bogotá",
-    profesion: "Baqueano",
-    direccion: "Direccion de Conocimiento",
-    gerencia: "Centro de Colecciones y Gestión de Especie",
   },
   {
     id: "493",
@@ -5363,15 +5179,6 @@ export const directoryData = [
   },
   {
     id: "504",
-    name: "Felix L. Muñoz",
-    position: "Conductor Logístico",
-    email: "fmunoz@humboldt.org.co",
-    image:
-      "img/directorio/DIFA/gerenciaadministrativa/compras/Felix Leonardo Muñoz Soler.jpg",
-    ciudad: "bogota",
-    profesion: "",
-    direccion: "Dirección Financiera y Administrativa",
-    gerencia: "Gerencia Administrativa",
   },
   {
     id: "505",
